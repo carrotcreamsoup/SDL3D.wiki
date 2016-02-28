@@ -1,3 +1,4 @@
+* [[Tutorial]]
 * Lua API reference
   * [[Global]]
   * [[Game]]
