@@ -3,7 +3,7 @@ This class contains everything concerning your game. The only way to get a refer
 # _[[Class|Class vs Module]]_ Game
 * [getGame](#getGame)
 
-## <a name"quit"></a>quit()
+## <a name"quit"></a>nil quit()
 Quits the game. No cleanup is required
 
 ## <a name"getGame"></a>setName()
