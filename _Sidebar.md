@@ -1,4 +1,4 @@
-* [[Understanding this Wiki]]
+* [[Understanding the Lua API reference]]
 * [[Tutorial]]
 * Lua API reference
   * [[Global]]
