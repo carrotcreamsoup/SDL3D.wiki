@@ -1,4 +1,4 @@
-Global contains all the functions that are laying around in the global Lua namespace.You need to call these functions without any class or module like so:
+Global contains all the functions that are laying around in the global Lua namespace.You need to call these functions without any class or module like so: `getGame()`
 ```lua
 getGame()
 ```
