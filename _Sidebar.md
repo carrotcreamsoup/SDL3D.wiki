@@ -1,3 +1,2 @@
 * Lua API reference
   * [Global]
-  *
