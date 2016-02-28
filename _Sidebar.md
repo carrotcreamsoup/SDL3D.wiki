@@ -1,2 +1,2 @@
 * Lua API reference
-  * [Global]
+  * hrr [Global]
