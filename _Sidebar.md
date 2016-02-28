@@ -1,2 +1,2 @@
 * Lua API reference
-  * dfgfg [Globalfgfdg] dfgfd
+  * [Globalfgfdg](hello)
