@@ -1,4 +1,5 @@
 Global contains all the functions that are laying around in the global Lua namespace.You need to call these functions without any class or module like so: `getGame()`
 
-## <a name"annnnncor"></a>getGame()
-This 
+* [#getGame]
+
+## <a name"getGame"></a>getGame()
