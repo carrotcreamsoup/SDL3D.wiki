@@ -27,6 +27,7 @@
   * [[ShadedObject]]
   * [[Light]]
   * [[Utils]]
+  * [[IVec2]]
   * [[Vec2]]
   * [[Vec3]]
   * [[Vec4]]
