@@ -1,2 +1,2 @@
-* Lua API reference
+1. Lua API reference
 ⋅⋅* Luaaa
