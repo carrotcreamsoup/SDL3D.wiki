@@ -1,2 +1,6 @@
+Global contains all the functions that are laying around in the global Lua namespace.You need to call these functions without any class or module:
+```c++
+hi();
+```
 
 ## <a name"annnnncor"></a>getGame()
