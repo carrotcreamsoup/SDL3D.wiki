@@ -40,7 +40,7 @@ Same as _addTexture()_, but with a name instead of an automatically generated on
 Find the texture by name.
 
 ### <a name="clearTextures"></a>clearTextures()
-Clear all _[[Textures|Texture_]], great for freeing vram!
+Clear all _[[Textures|Texture]], great for freeing vram!
 
 ### <a name="addObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ addObjectGeometryGroup(_string_ objectFile)
 Add an _[[ObjectGeometryGroup]]_ and store it on the GPU. This would be a _.obj_ file containing one or more objects. Generates a name from the file name. Returns the newly create object geometry group.
