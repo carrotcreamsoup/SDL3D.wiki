@@ -1,6 +1,6 @@
 This class contains everything concerning your game. The only way to get a reference to it is by calling [[getGame|Global#getGame]]
 
-# Class _[Game]_
+# Class [_Game_]
 * [getGame](#getGame)
 
 ## <a name"getGame"></a>getGame()
