@@ -1,5 +1,6 @@
 * [[Understanding the Lua API reference]]
 * [[Tutorial]]
+* [[Pixels vs Meters]]
 * Lua API reference
   * [[Global]]
   * [[Game]]
