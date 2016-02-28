@@ -3,3 +3,23 @@ Global contains all the functions that are laying around in the global Lua names
 * [getGame](#getGame)
 
 ## <a name"getGame"></a>getGame()
+
+dfsdfsd
+sdf
+sdf
+sdf
+sdfs
+dfs
+df
+sdf
+sd
+f
+sdf
+ds
+f
+sdf
+sdfs
+df
+sdf
+
+sdf
