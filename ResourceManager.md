@@ -11,6 +11,7 @@ This class contains and keeps track of all resources (objects, textures, shaders
 * [clearTextures](#clearTextures)
 * [addObjectGeometryGroup](#addObjectGeometryGroup)
 * [addNamedObjectGeometryGroup](#addNamedObjectGeometryGroup)
+* [addCustomObjectGeometryGroup](#addCustomObjectGeometryGroup)
 * [findObjectGeometryGroup](#findObjectGeometryGroup)
 * [clearObjectGeometryGroup](#clearObjectGeometryGroup)
 * [addSound](#addSound)
@@ -46,7 +47,10 @@ Clear all [[Textures|Texture]], great for freeing vram!
 Add an [[ObjectGeometryGroup]] and store it on the GPU. This would be a _.obj_ file containing one or more objects. Generates a name from the file name. Returns the newly create object geometry group. Objects in the object file that have the same name will be modified to have unique names.
 
 ### <a name="addNamedObjectGeometryGroup"></a>_[[Shader]]&_ addNamedObjectGeometryGroup(_string_ objectGeometryGroupName, _string_ objectFile)
-Add an [[ObjectGeometry]] and specify a name instead of automatically generating one from the file name. Returns the newly create object geometry group.
+Add an [[ObjectGeometryGroup]] and specify a name instead of automatically generating one from the file name. Returns the newly create object geometry group.
+
+### <a name="addCustomObjectGeometryGroup"></a>_[[Shader]]&_ addCustomObjectGeometryGroup(_[[ObjectGeometryGroup]]&_ customGroupToTrack)
+Add an [[ObjectGeometryGroup]] that was created from Lua. The only use to this function is to let the ResourceManager track the object geometry group for us.
 
 ### <a name="findTheObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ findTheObjectGeometryGroup(_string_ shaderName)
 Find the [[ObjectGeometryGroup]] by name.
