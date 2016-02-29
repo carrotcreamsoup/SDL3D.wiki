@@ -43,7 +43,7 @@ Find the texture by name.
 Clear all [[Textures|Texture]], great for freeing vram!
 
 ### <a name="addObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ addObjectGeometryGroup(_string_ objectFile)
-Add an [[ObjectGeometryGroup]] and store it on the GPU. This would be a _.obj_ file containing one or more objects. Generates a name from the file name. Returns the newly create object geometry group.
+Add an [[ObjectGeometryGroup]] and store it on the GPU. This would be a _.obj_ file containing one or more objects. Generates a name from the file name. Returns the newly create object geometry group. Objects in the object file that have the same name will be modified to have unique names.
 
 ### <a name="addNamedObjectGeometryGroup"></a>_[[Shader]]&_ addNamedObjectGeometryGroup(_string_ objectGeometryGroupName, _string_ objectFile)
 Add an [[ObjectGeometry]] and specify a name instead of automatically generating one from the file name. Returns the newly create object geometry group.
