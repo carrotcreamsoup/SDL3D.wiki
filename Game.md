@@ -45,7 +45,7 @@ Get the game's window upper left corner position on the screen.
 ### <a name="reCenterMainWindow"></a>reCenterMainWindow()
 Re-center the game's window. Useful after changing the size.
 
-### <a name="setGaphicsBackgroundColor"></a>setGaphicsBackgroundColor(_[[Vec3]]_ color)
+### <a name="setGraphicsBackgroundColor"></a>setGraphicsBackgroundColor(_[[Vec3]]_ color)
 Set the background color (the clear color). Anything will be drawn over this.
 
 ### <a name="getGraphicsBackgroundColor"></a>_[[Vec3]]_ getGraphicsBackgroundColor()
