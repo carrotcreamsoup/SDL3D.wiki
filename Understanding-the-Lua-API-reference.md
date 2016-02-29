@@ -4,3 +4,7 @@ To simplify and clarify the documentation, we have chosen some common ground:
 * An ampersand after a class name means it is a reference to and it is not copied (think like C++). The Wiki will follow this syntax for the Lua docs even if the C++ function returns a pointer, for example.
 
   > Game& getGame()
+
+* <a name="constructors"></a>Constructors are special types of functions that allow you to construct a class instance from lua. You can call this constructor by calling the class name as a function. The constructor will return the newly created object:
+
+  > local myVector = [[Vec3]](0, 1, 0) 
