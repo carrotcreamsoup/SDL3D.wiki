@@ -50,9 +50,9 @@ Add an [[ObjectGeometryGroup]] and store it on the GPU. This would be a _.obj_ f
 Add an [[ObjectGeometryGroup]] and specify a name instead of automatically generating one from the file name. Returns the newly create object geometry group.
 
 ### <a name="addCustomObjectGeometryGroup"></a>_[[Shader]]&_ addCustomObjectGeometryGroup(_[[ObjectGeometryGroup]]&_ customGroupToTrack)
-Add an [[ObjectGeometryGroup]] that was created from Lua. The only use to this function is to let the ResourceManager track the object geometry group for us.
+Add an [[ObjectGeometryGroup]] that was created from Lua. The only use to this function is to let the resource manager track the object geometry group for us so we can get it back using [findObjectGeometryGroup](#findObjectGeometryGroup).
 
-### <a name="findTheObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ findTheObjectGeometryGroup(_string_ shaderName)
+### <a name="findObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ findObjectGeometryGroup(_string_ shaderName)
 Find the [[ObjectGeometryGroup]] by name.
 
 ### <a name="clearObjectGeometryGroups"></a>clearObjectGeometryGroups()
