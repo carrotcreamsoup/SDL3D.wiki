@@ -5,6 +5,10 @@ To simplify and clarify the documentation, we have chosen some common ground:
 
   > Game& getGame()
 
+* Curly braces around a type indicates an array:
+
+  > {ObjectGeometry} getObjectGeometries()
+
 * <a name="constructors"></a>Constructors are special types of functions that allow you to construct a class instance from Lua. You can call this constructor by calling the class name as a function. The constructor will return the newly created object:
 
   > local myVector = [[Vec3]](0, 1, 0) 
