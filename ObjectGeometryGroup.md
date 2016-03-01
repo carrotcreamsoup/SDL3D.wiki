@@ -2,7 +2,7 @@ An object geometry group is a group of [[ObjectGeometries|ObjectGeometry]]. You 
 
 Object geometry coords found in the _.obj_ file are in [[pixels, not meters|Pixels vs Meters]].
 
-# _[[Class|Class vs Module]]_ Texture
+# _[[Class|Class vs Module]]_ ObjectGeometryGroup
 * _[[Constructor|Understanding the Lua API reference#constructors]]_ [ObjectGeometryGroup](#objectGeometryGroup)
 * [getName](#getName)
 * [addObjectGeometry](#addObjectGeometry)
