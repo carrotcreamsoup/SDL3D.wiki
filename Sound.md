@@ -3,7 +3,7 @@ Sound is great to enrich a game. This class is a simplified version of [SDL_mixe
 See [[ResourceManager's addSound|ResourceManager#addSound]] for details on how to add a song.
 There are a couple of sound types, see [[SoundType]] for more information on them.
 
-Only one music can play at a time!! See [[SoundType]].
+Only one music can play at a time!! See [[the music type|SoundType#music]].
 
 # _[[Class|Class vs Module]]_ Sound
 * [getName](#getName)
