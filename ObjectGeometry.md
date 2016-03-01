@@ -9,13 +9,13 @@ An object geometry holds all the necessary data to create an object (indices, ve
 * [getNormalBuffer](#getNormalBuffer)
 
 ### <a name="objectGeometry"></a>ObjectGeometry(_string_ name, _\{int\}_ indices, _\{[[Vec3]]\}_ positions, _\{[[Vec2]]\}_ UVCoords, _\{[[Vec3]]\}_ normals, 
-Get the texture's name.
+Create a new geometry. Consider using an [[ObjectGeometryGroup]] for holding your geometries. Then, you can use the [[ResourceManager]] to track them. However, simply using an object geometry by its own is fine.
 
 ### <a name="getName"></a>_string_ getName()
-Get the object geometry's name
+Get the object geometry's name.
 
-### <a name="getIndexBuffer"></a>_string_ getIndexBuffer()
-Get the index buffer. The number of elements in this buffer is equal to the amount of vertices in the mesh. Each value in this buffer holds an index to the other buffers (positions, UVs, normals). If you want to avoid this 
+### <a name="getIndexBuffer"></a>_[[GPUBuffer]]&_ getIndexBuffer()
+Get the index buffer. The number of elements in this buffer is equal to the amount of vertices in the mesh. Each value in this buffer holds an index to the other buffers (positions, UVs, normals). If you want to avoid this, just set the index buffer from 0 to n number of vertices, and fill in your other buffers as you wish (in the order of your vertices. THE INDEX BUFFER HAS 0-BASED INDICES SINCE THIS IS WHAT OPENGL WANTS.
 
 ### <a name="getName"></a>_string_ getName()
 Get the texture's name.
