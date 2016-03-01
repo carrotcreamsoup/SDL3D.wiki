@@ -1,6 +1,6 @@
 An object geometry group is a group of [[ObjectGeometries|ObjectGeometry]]. You load these geometries from an _.obj_ file. When creating those, make sure you save them as individual objects in the _.obj_ file.
 
-Object geometry coords found in the _.obj_ file are in [[pixels, not meters|Pixels vs Meters]].
+Object geometry coords found in the _.obj_ file are in [[pixels, not meters|Pixels vs Meters]]. See [[ResouceManager's addObjectGeometryGroup|ResourceManager#addObjectGeometryGroup]] for details on how to add a group from an object file.
 
 # _[[Class|Class vs Module]]_ ObjectGeometryGroup
 * _[[Constructor|Understanding the Lua API reference#constructors]]_ [ObjectGeometryGroup](#objectGeometryGroup)
