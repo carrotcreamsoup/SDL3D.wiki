@@ -59,9 +59,9 @@ Find the [[ObjectGeometryGroup]] by name.
 Clear all [[ObjectGeometryGroups|ObjectGeometryGroup]] from memory.
 
 ### <a name="addSound"></a>_[[Sound]]&_ addSound(_string_ soundFile, _[[SoundType]]_ soundType)
-Add a new [[Sound]]. See [[SoundType]] for more information on each type.
+Add a new [[Sound]]. See [[SoundType]] for more information on each type. The sound's name is generated from the file name.
 
-### <a name="addNamedSound"></a>_[[Sound]]&_ addNamedSound(_string_ soundName, _string_ soundFile)
+### <a name="addNamedSound"></a>_[[Sound]]&_ addNamedSound(_string_ soundName, _string_ soundFile, _[[SoundType]]_ soundType)
 Add a new [[Sound]] with the specified name.
 
 ### <a name="findSound"></a>_[[Sound]]&_ findSound(_string_ soundName)
