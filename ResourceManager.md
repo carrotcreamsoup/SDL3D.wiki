@@ -31,10 +31,10 @@ Find the shader by name.
 ### <a name="clearShaders"></a>clearShaders()
 Clears all [[Shaders|Shader]] from memory.
 
-### <a name="addTexture"></a>_[[Shader]]&_ addTexture(_string_ textureFile, _[[TextureType]]_ type)
+### <a name="addTexture"></a>_[[Texture]]&_ addTexture(_string_ textureFile, _[[TextureType]]_ type)
 Add a [[Shader]] and store it on the GPU. See [[TextureType]] for information on types. Generates name from file name. Returns the newly create texture.
 
-### <a name="addNamedTexture"></a>_[[Shader]]&_ addNamedTexture(_string_ textureName, _string_ textureFile)
+### <a name="addNamedTexture"></a>_[[Texture]]&_ addNamedTexture(_string_ textureName, _string_ textureFile)
 Same as _addTexture()_, but with a name instead of an automatically generated one. Returns the newly created texture.
 
 ### <a name="findTexture"></a>_[[Texture]]&_ findTexture(_string_ textureName)
@@ -46,10 +46,10 @@ Clear all [[Textures|Texture]], great for freeing vram!
 ### <a name="addObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ addObjectGeometryGroup(_string_ objectFile)
 Add an [[ObjectGeometryGroup]] and store it on the GPU. This would be a _.obj_ file containing one or more objects. Generates a name from the file name. Returns the newly create object geometry group. Objects in the object file that have the same name will be modified to have unique names.
 
-### <a name="addNamedObjectGeometryGroup"></a>_[[Shader]]&_ addNamedObjectGeometryGroup(_string_ objectGeometryGroupName, _string_ objectFile)
+### <a name="addNamedObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ addNamedObjectGeometryGroup(_string_ objectGeometryGroupName, _string_ objectFile)
 Add an [[ObjectGeometryGroup]] and specify a name instead of automatically generating one from the file name. Returns the newly create object geometry group.
 
-### <a name="addCustomObjectGeometryGroup"></a>_[[Shader]]&_ addCustomObjectGeometryGroup(_[[ObjectGeometryGroup]]&_ customGroupToTrack)
+### <a name="addCustomObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ addCustomObjectGeometryGroup(_[[ObjectGeometryGroup]]&_ customGroupToTrack)
 Add an [[ObjectGeometryGroup]] that was created from Lua. The only use to this function is to let the resource manager track the object geometry group for us so we can get it back using [findObjectGeometryGroup](#findObjectGeometryGroup).
 
 ### <a name="findObjectGeometryGroup"></a>_[[ObjectGeometryGroup]]&_ findObjectGeometryGroup(_string_ shaderName)
