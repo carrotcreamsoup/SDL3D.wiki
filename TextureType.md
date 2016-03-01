@@ -1,4 +1,4 @@
-SDL3D supports multiple texture types.
+SDL3D supports multiple texture types. Specify a type when [[adding a texture in the resource manager|ResourceManager#addTexture]].
 
 # _[[Module|Class vs Module]]_ TextureType
 * [BMP](#bmp)
