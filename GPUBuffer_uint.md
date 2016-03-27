@@ -8,8 +8,8 @@ This buffer holds uints (unsigned ints). These are positive-only numbers.
 * [readData](#readData)
 * [modifyData](#modifyData)
 
-### <a name="getName"></a>_string_ getName()
-Get the object geometry's name.
+### <a name="setMutableData"></a>setMutableData({unsigned int} data)
+Set the buffer's data as mutable. This
 
 ### <a name="getName"></a>_string_ getName()
 Get the object geometry's name.
