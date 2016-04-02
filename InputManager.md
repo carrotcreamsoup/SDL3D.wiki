@@ -1,4 +1,6 @@
-This class deals with keyboard input. Currently, it only supports polling, so keep this in mind. Check out [[KeyCode]] for all key codes you can register.
+This class deals with keyboard input. You get the game's input manager by calling [[getInputManager()|Game#getInputManager]].
+
+Currently, it only supports polling, so keep this in mind. Check out [[KeyCode]] for all key codes you can register.
 
 # _[[Class|Class vs Module]]_ InputManager
 * [registerKey](#registerKey)
