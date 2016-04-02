@@ -4,7 +4,7 @@ Here you can find all available key codes for registering in the [[Inputmanager]
 
 # _[[Module|Class vs Module]]_ KeyCode
 * [Special keys](#specialKeys)
-* [Characters](#characters)
+* [Letters](#letters)
 
 ### <a name="specialKeys"></a>Special Keys
 * UP
@@ -16,5 +16,11 @@ Here you can find all available key codes for registering in the [[Inputmanager]
 * SPACE
 * BACKSPACE
 
-### <a name="characters"></a>Characters
-A compressed _.dds_ texture. It can either be compressed by DXT1, DXT3 or DXT5. Keep in mind that you HAVE to flip the texture (on the y-axis) before compressing (check out the compress tool in the tools directory).
+### <a name="letters"></a>Letters
+You have access to all letters like so:
+
+    KeyCode.a
+    KeyCode.b
+    ...
+
+You can check if [LSHIFT or RSHIFT](#specialKeys) is pressed to check if the pressed key would be capitalized.
