@@ -5,7 +5,7 @@ To simplify and clarify the documentation, we have chosen some common ground:
 
   > Game& getGame()
 
-* Curly braces around a type indicates an array:
+* Curly braces around a type indicate an array:
 
   > {ObjectGeometry} getObjectGeometries()
 
