@@ -1,4 +1,4 @@
-Here you can find all available key codes for registering in the [[Inputmanager]]. For example:
+Here you can find all available key codes for registering in the [[InputManager]]. For example:
 
     getGame():getInputManager():registerKey(KeyCode.UP)
 
