@@ -1,4 +1,4 @@
-This class contains and keeps track of all resources (objects, textures, shaders, etc). You get the game's resource manager by calling [[getResourcemanager()|Game#getResourceManager]].
+This class contains and keeps track of all resources (objects, textures, shaders, etc). You can get the game's resource manager with [[getResourcemanager()|Game#getResourceManager]].
 
 # _[[Class|Class vs Module]]_ ResourceManager
 * [addShader](#addShader)
