@@ -17,5 +17,5 @@ Set the buffer's data as immutable. This replaces all of the current data. This 
 ### <a name="read"></a>_\{unsigned int\}_ read()
 Read the buffer's data. Beware! This copies the data, so it can be quite heavy.
 
-### <a name="modify"></a>modify()
-Modify the buffer's data. Only works if the data is immutable, see [setMutableData()](#setMutableData).
+### <a name="modify"></a>modify(_int_ offset, _\{unsigned int\}_ data)
+Replace the buffer's data at the offset with new data. Only works if the data is immutable, see [setMutableData()](#setMutableData).
