@@ -11,7 +11,7 @@ This buffer holds unsigned ints. These are positive-only numbers.
 ### <a name="setMutableData"></a>setMutableData(_\{unsigned int\}_ data)
 Set the buffer's data as mutable. This replaces all of the current data. This data can be modified.
 
-### <a name="setImmutableData"></a>setImmutableData()
+### <a name="setImmutableData"></a>setImmutableData(_\{unsigned int\}_ data)
 Set the buffer's data as immutable. This replaces all of the current data. This data cannot be modified.
 
 ### <a name="read"></a>_\{unsigned int\}_ read()
