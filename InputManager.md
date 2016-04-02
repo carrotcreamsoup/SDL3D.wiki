@@ -4,13 +4,13 @@ Currently, it only supports polling, so keep this in mind. Check out [[KeyCode]]
 
 # _[[Class|Class vs Module]]_ InputManager
 * [registerKey](#registerKey)
-* [registerKeys](#setImregisterKeysutableData)
+* [registerKeys](#registerKeys)
 * [isKeyPressed](#isKeyPressed)
 
 ### <a name="registerKey"></a>registerKey(_[[KeyCode]]_ keyCode)
 Register a key. SDL3D will now keep track of its state, and you can easily check if it is being pressed with [isKeyPressed()](#isKeyPressed).
 
-### <a name="registerKeys"></a>registerKey(_[[KeyCode]]_ keyCode)
+### <a name="registerKeys"></a>registerKeys(_[[KeyCode]]_ keyCode)
 Register keys. Same as [registerKey()](#registerKey), but with multiple keys, useful to avoid having to call _registerKey()_ a bunch of times.
 
 ### <a name="isKeyPressed"></a>isKeyPressed(_[[KeyCode]]_ keyCode)
