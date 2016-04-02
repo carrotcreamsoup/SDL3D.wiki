@@ -1,4 +1,4 @@
-A GPUBuffer is a chunk of memory stored on your graphics card. [[ObjectGeometries|ObjectGeometry]] heavily use them.
+A GPUBuffer is a chunk of memory stored on your graphics card. [[ObjectGeometries|ObjectGeometry]] makes big use of them.
 
 This buffer holds uints (unsigned ints). These are positive-only numbers.
 
