@@ -13,7 +13,7 @@ This class contains and keeps track of all resources (objects, textures, shaders
 * [addNamedObjectGeometryGroup](#addNamedObjectGeometryGroup)
 * [addCustomObjectGeometryGroup](#addCustomObjectGeometryGroup)
 * [findObjectGeometryGroup](#findObjectGeometryGroup)
-* [clearObjectGeometryGroup](#clearObjectGeometryGroup)
+* [clearObjectGeometryGroups](#clearObjectGeometryGroups)
 * [addSound](#addSound)
 * [addNamedSound](#addNamedSound)
 * [findSound](#findSound)
