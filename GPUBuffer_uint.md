@@ -1,6 +1,6 @@
 A GPUBuffer is a chunk of memory stored on your graphics card. [[ObjectGeometries|ObjectGeometry]] makes big use of them.
 
-This buffer holds uints (unsigned ints). These are positive-only numbers.
+This buffer holds unsigned ints. These are positive-only numbers.
 
 # _[[Class|Class vs Module]]_ GPUBuffer_uint
 * [setMutableData](#setMutableData)
