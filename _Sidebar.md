@@ -2,6 +2,7 @@
 * [[Tutorial]]
 * [[Pixels vs Meters]]
 * Lua API reference
+  * [[Callbacks]]
   * [[Global]]
   * [[Game]]
   * [[Engine]]
