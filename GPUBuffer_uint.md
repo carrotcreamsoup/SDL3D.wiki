@@ -5,17 +5,17 @@ This buffer holds uints (unsigned ints). These are positive-only numbers.
 # _[[Class|Class vs Module]]_ GPUBuffer_uint
 * [setMutableData](#setMutableData)
 * [setImmutableData](#setImmutableData)
-* [readData](#readData)
-* [modifyData](#modifyData)
+* [read](#read)
+* [modify](#modify)
 
-### <a name="setMutableData"></a>setMutableData({unsigned int} data)
-Set the buffer's data as mutable. This
+### <a name="setMutableData"></a>setMutableData(_\{unsigned int\}_ data)
+Set the buffer's data as mutable. This replaces all of the current data. This data can be modified.
 
-### <a name="getName"></a>_string_ getName()
-Get the object geometry's name.
+### <a name="setImmutableData"></a>setImmutableData()
+Set the buffer's data as immutable. This replaces all of the current data. This data cannot be modified.
 
-### <a name="getName"></a>_string_ getName()
-Get the object geometry's name.
+### <a name="read"></a>_\{unsigned int\}_ read()
+Read the buffer's data. Beware! This copies the data, so it can be quite heavy.
 
-### <a name="getName"></a>_string_ getName()
-Get the object geometry's name.
+### <a name="modify"></a>modify()
+Modify the buffer's data. Only works if the data is immutable, see [setMutableData()](#setMutableData).
