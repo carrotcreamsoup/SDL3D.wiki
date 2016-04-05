@@ -29,7 +29,7 @@ Add a [[Shader]], but specify the name to find them later. Same as _addShader()_
 Find the shader by name.
 
 ### <a name="clearShaders"></a>clearShaders()
-Clears all [[Shaders|Shader]] from memory.
+Clear all [[Shaders|Shader]] from memory.
 
 ### <a name="addTexture"></a>_[[Texture]]&_ addTexture(_string_ textureFile, _[[TextureType]]_ type)
 Add a [[Shader]] and store it on the GPU. See [[TextureType]] for information on types. Generates name from file name. Returns the newly create texture.
