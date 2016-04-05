@@ -17,7 +17,7 @@ This class contains everything concerning your game. The only way to get a refer
 * [getEntityManager](#getEntityManager)
 
 ### <a name="quit"></a>quit()
-Quit the game. No cleanup is required
+Quit the game. No cleanup is required.
 
 ### <a name="setName"></a>setName(_string_ name)
 Set the game's name (this name will be visible on the window's title bar).
