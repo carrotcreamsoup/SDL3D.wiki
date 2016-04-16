@@ -27,7 +27,7 @@ Play the sound. Calling this will start playing the sound from the beginning. Wi
 Returns true on success, false otherwise. Keep in mind checking for success is virtually useless from Lua; SDL3D already does this.
 
 ### <a name="isPlaying"></a>_bool_ isPlaying()
-Check if the sound is playing. Does NOT check if it is paused, only checks if [play()](#play) had been called.
+Check if the sound is playing. Does **not** check if it is paused, only checks if [play()](#play) had been called.
 
 ### <a name="halt"></a>_bool_ halt()
 Halt the sound. You need to call [play()](#play) to play the sound again. Returns true on success, false otherwise. Keep in mind checking for success is virtually useless from Lua; SDL3D already does this.
@@ -47,7 +47,7 @@ Fade-in the sound. This is equivalent to [play()](#play), but with a fade-in eff
 Returns true on success, false otherwise. Keep in mind checking for success is virtually useless from Lua; SDL3D already does this.
 
 ### <a name="fadeOut"></a>_bool_ fadeOut(_float_ fadeTime)
-Fade-out the sound. This is equivalent to [halt()](#halt), but with a fade-out effect. The fade time is in seconds. If loo
+Fade-out the sound. This is equivalent to [halt()](#halt), but with a fade-out effect. The fade time is in seconds.
 
 Returns true on success, false otherwise. Keep in mind checking for success is virtually useless from Lua; SDL3D already does this.
 
