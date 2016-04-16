@@ -1,4 +1,4 @@
-This class keeps track of all entities (classes derived from [[Entity]]). Anything in here will automatically be updated each step.
+This class keeps track of all entities (classes derived from [[Entity]]). Anything in here will automatically be updated each step and be rendered if possible.
 
 # _[[Class|Class vs Module]]_ EntityManager
 * [getGameCamera](#getGameCamera)
