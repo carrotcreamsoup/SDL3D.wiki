@@ -1,0 +1,1 @@
+Keep in mind that all error handling from C++ functions are handled on the C++ side. So, even if a function returns false on failure, if it does fail it will be handled from C++.
