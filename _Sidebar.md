@@ -2,6 +2,7 @@
 * [[Tutorial]]
 * [[Pixels vs Meters]]
 * [[Indices]]
+* [[Notes]]
 * Lua API reference
   * [[Callbacks]]
   * [[Global]]
