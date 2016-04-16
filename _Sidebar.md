@@ -1,6 +1,7 @@
 * [[Understanding the Lua API reference]]
 * [[Tutorial]]
 * [[Pixels vs Meters]]
+* [[Indices]]
 * Lua API reference
   * [[Callbacks]]
   * [[Global]]
