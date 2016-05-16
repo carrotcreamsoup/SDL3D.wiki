@@ -15,6 +15,7 @@ This class contains everything concerning your game. The only way to get a refer
 * [getResourceManager](#getResourceManager)
 * [getInputManager](#getInputManager)
 * [getEntityManager](#getEntityManager)
+* [getGraphicsManager](#getGraphicsManager)
 
 ### <a name="quit"></a>quit()
 Quit the game. No cleanup is required.
@@ -45,12 +46,6 @@ Get the game's window upper left corner position on the screen.
 ### <a name="reCenterMainWindow"></a>reCenterMainWindow()
 Re-center the game's window. Useful after changing the size.
 
-### <a name="setGraphicsBackgroundColor"></a>setGraphicsBackgroundColor(_[[Vec3]]_ color)
-Set the background color (the clear color). Anything will be drawn over this.
-
-### <a name="getGraphicsBackgroundColor"></a>_[[Vec3]]_ getGraphicsBackgroundColor()
-Get the background color.
-
 ### <a name="getResourceManager"></a>_[[ResourceManager]]&_ getResourceManager()
 Get the game's resource manager object.
 
@@ -59,3 +54,6 @@ Get the game's input manager.
 
 ### <a name="getEntityManager"></a>_[[EntityManager]]_ getEntityManager()
 Get the game's entity manager.
+
+### <a name="getGraphicsManager"></a>_[[GraphicsManager]]_ getGraphicsManager()
+Get the game's graphics manager.
