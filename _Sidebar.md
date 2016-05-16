@@ -30,6 +30,7 @@
   * [[TexturedObject]]
   * [[ShadedObject]]
   * [[Light]]
+  * [[GraphicsManager]]
   * [[Utils]]
   * [[IVec2]]
   * [[Vec2]]
