@@ -1,7 +1,6 @@
 * [[Understanding the Lua API reference]]
 * [[Tutorial]]
 * [[Units]]
-* [[Indices]]
 * [[Notes]]
 * Lua API reference
   * [[Callbacks]]
