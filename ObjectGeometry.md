@@ -18,7 +18,7 @@ Get the object geometry's name.
 Get the index buffer. The number of elements in this buffer is equal to the amount of vertices in the mesh. Each value in this buffer holds an index to the other buffers (positions, UVs, normals). If you want to avoid this, just set the index buffer from 0 to n number of vertices, and fill in your other buffers as you wish (in the order of your vertices). **The index buffer has 0-based indices, since this is what OpenGL wants.**
 
 ### <a name="getPositionBuffer"></a>_[[GPUBuffer_vec3]]&_ getPositionBuffer()
-Get the position buffer. This buffer holds all the vertex positions of the meshes, in [[pixels!|Units]]. Keep in mind that they are indexed, check out [getIndexBuffer()](#getIndexBuffer).
+Get the position buffer. This buffer holds all the vertex positions of the meshes, in [[pixels|Units]]!. Keep in mind that they are indexed, check out [getIndexBuffer()](#getIndexBuffer).
 
 ### <a name="getUVBuffer"></a>_[[GPUBuffer_vec2]]&_ getUVBuffer()
 Get the UV buffer. This buffer holds the UV-coords (texcoords) of the mesh. Keep in mind it is indexed, check out [getIndexBuffer()](#getIndexBuffer).
