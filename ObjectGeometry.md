@@ -15,7 +15,7 @@ Create a new geometry. Consider using an [[ObjectGeometryGroup]] for holding you
 Get the object geometry's name.
 
 ### <a name="getIndexBuffer"></a>_[[GPUBuffer_uint]]&_ getIndexBuffer()
-Get the index buffer. The number of elements in this buffer is equal to the amount of vertices in the mesh. Each value in this buffer holds an index to the other buffers (positions, UVs, normals). If you want to avoid this, just set the index buffer from 0 to n number of vertices, and fill in your other buffers as you wish (in the order of your vertices). **The index buffer has 0-based indices, since this is what OpenGL wants. See _[[indices|Indices]]_.**
+Get the index buffer. The number of elements in this buffer is equal to the amount of vertices in the mesh. Each value in this buffer holds an index to the other buffers (positions, UVs, normals). If you want to avoid this, just set the index buffer from 0 to n number of vertices, and fill in your other buffers as you wish (in the order of your vertices). **The index buffer has 0-based indices, since this is what OpenGL wants.
 
 ### <a name="getPositionBuffer"></a>_[[GPUBuffer_vec3]]&_ getPositionBuffer()
 Get the position buffer. This buffer holds all the vertex positions of the meshes. Keep in mind that they are indexed, check out [getIndexBuffer()](#getIndexBuffer).
