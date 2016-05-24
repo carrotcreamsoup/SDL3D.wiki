@@ -1,6 +1,6 @@
 * [[Understanding the Lua API reference]]
 * [[Tutorial]]
-* [[Pixels vs Meters]]
+* [[Units]]
 * [[Indices]]
 * [[Notes]]
 * Lua API reference
