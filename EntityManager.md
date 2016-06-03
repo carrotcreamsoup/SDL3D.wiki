@@ -32,7 +32,7 @@ Get an array of all objects.
 Add a light to the manager. It will not be copied, but of course you don't need to worry about deconstructing from Lua while it is in the entity manager. [[Returns false on failure|Notes#errorHandling]].
 
 ### <a name="removeLightByIndex"></a>_[[Light]]&_ removeLightByIndex(_unsigned int_ [[index|Indices]])
-Remove a light from the manager. Returns a reference to the removed light.
+Remove a light from the manager. **The index is 0-based because of C++!** Returns a reference to the removed light.
 
 ### <a name="removeLight"></a>_bool_ removeLight(_[[Light]]&_)
 Remove an light. [[Returns false on failure|Notes#errorHandling]].
