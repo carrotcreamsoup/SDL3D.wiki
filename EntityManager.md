@@ -20,7 +20,7 @@ Get the camera displaying on the screen.
 Add an object to the manager. It will not be copied, but of course you don't need to worry about deconstructing from Lua while it is in the entity manager. [[Returns false on failure|Notes#errorHandling]].
 
 ### <a name="removeObjectByIndex"></a>_[[Object]]&_ removeObjectByIndex(_unsigned int_ [[index|Indices]])
-Remove an object from the manager. Returns a reference to the removed object.
+Remove an object from the manager. **The index is 0-based since it is done on the C++ side!** Returns a reference to the removed object.
 
 ### <a name="removeObject"></a>_bool_ removeObject(_[[Object]]&_)
 Remove an object. [[Returns false on failure|Notes#errorHandling]].
