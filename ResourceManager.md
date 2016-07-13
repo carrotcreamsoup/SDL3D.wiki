@@ -22,6 +22,8 @@ This class contains and keeps track of all resources (objects, textures, shaders
 ### <a name="addShader"></a>_[[Shader]]&_ addShader(_string_ vertexShaderFile, _string_ fragmentShaderFile)
 Add (and process) a [[Shader]] program. The files are in the shaders directory. The name shader name is automatically generated from the file names. Returns the newly create shader.
 
+---
+
 ### <a name="addNamedShader"></a>_[[Shader]]&_ addNamedShader(_string_ name, _string_ vertexShaderFile, _string_ fragmentShaderFile)
 Add a [[Shader]], but specify the name to find them later. Same as _addShader()_. Returns the newly created shader.
 
