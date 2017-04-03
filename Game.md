@@ -40,7 +40,7 @@ Set the game's max frames per second. Normally, this is 60. Surpassing 120 can l
 ### <a name="setMainWindowPosition"></a>setMainWindowPosition(_[[IVec2]]_ position)
 Set the upper left corner of the game's window based on the screen's upper left corner.
 
-### <a name"getMainWindowPosition"></a>_[[IVec2]]_ getMainWindowPosition()
+### <a name="getMainWindowPosition"></a>_[[IVec2]]_ getMainWindowPosition()
 Get the game's window upper left corner position on the screen.
 
 ### <a name="reCenterMainWindow"></a>reCenterMainWindow()
